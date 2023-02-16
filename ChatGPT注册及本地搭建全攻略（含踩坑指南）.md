@@ -451,7 +451,7 @@ if __name__ == '__main__':
 
 ## 无偿赞助
 
-如果本文够帮助到您，不介意的话，请作者喝一杯咖啡吧:)，作者不会在支付宝上回复任何信息，有问题请加微信私聊：wanxinjiaoyu666,备注掘金
+如果本文够帮助到您，不介意的话，请作者喝一杯咖啡吧:)，作者不会在支付宝上回复任何信息，有问题请加微信私聊：wanxinjiaoyu666,备注chatgpt
 
 ![](https://p6-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/dceccb0a7d654f709348b032d3fa379f~tplv-k3u1fbpfcp-watermark.image?)
 
